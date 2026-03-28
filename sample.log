@@ -1,0 +1,7 @@
+192.168.1.10 Failed login for admin
+192.168.1.10 Failed login for admin
+192.168.1.10 Failed login for admin
+192.168.1.11 GET /index.html 200
+192.168.1.22 GET /wp-admin/install.php 404
+192.168.1.30 GET /download?file=../../etc/passwd 403
+192.168.1.41 GET /search?q=UNION%20SELECT%20password 500
